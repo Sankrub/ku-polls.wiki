@@ -1,8 +1,10 @@
 # Goal
 Creating a webpage poll with Django that admin can add, delete, edit and design the question in the poll and allow visitor to vote the answer for each question. 
 # Milestone
-1. Application displays a list of active polls and allows voting on each poll.
-2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
+1. Plan to done this iteration1 before due date.
+2. Application displays a question.
+3. User can select, vote and see the result (Total number of votes for each choice in a poll).
+4. Complete iteration1
 # Features
 1. A homepage that have questions.
 2. Each question is the link to the vote answer.
