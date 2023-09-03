@@ -1,9 +1,13 @@
 ## Timeline
 | Iteration | Features |
 |-----------|----------|
-| 1         | - Display a list of poll questions. |
-|           | - Each poll question is linked to a page that displays the question and a list of choices. |
-|           | - Visitors can choose a poll question and vote on it. Their votes are counted toward the total. |
-|           | - Visitors can see the total votes for each choice on a poll question after voting. |
-|           | - Every poll has a publication date (start date) and is only visible on or after that date. |
-|           | - The poll questions and responses are saved in a database. |
+| 1         | - A homepage that have questions. |
+|           | - Each question is the link to the vote answer. |
+|           | - Visitor can click the the question link and then choose the answer. |
+|           | - Visitor can vote after making sure of that answer. |
+|           | - Visitor can see the total result after voted. |
+|           | - Only admin can be create, delete or edit the question and the answer. |
+|           | - Polls have database for collect the information. |
+
+
+
