@@ -10,6 +10,7 @@ Creating a webpage poll with Django that admin can add, delete, edit and design 
 4. Visitor can vote after making sure of that answer.
 5. Only admin can be create, delete or edit the question and the answer.
 6. Polls have database for collect the information.
+7. User can see the total result after voted.
 # Acceptance Criteria 
 1. Clean interface
 2. Link that connect to the vote page.
