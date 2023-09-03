@@ -1,7 +1,6 @@
-# Ku Polls Project documents.
-
+# Project documentation for KU Polls web application project.
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
-# Iteration Plans
+## Iteration Plans
 * [[Iteration 1 plan]]
