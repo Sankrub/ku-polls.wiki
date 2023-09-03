@@ -9,5 +9,10 @@
 |           | - Only admin can be create, delete or edit the question and the answer. |
 |           | - Polls have database for collect the information. |
 
+## Tech and Tool
+* python
+* Django
+* Github
+
 
 
