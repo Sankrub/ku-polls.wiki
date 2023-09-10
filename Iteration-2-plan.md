@@ -13,3 +13,5 @@ Add the end date, which represents ending date of each question, and provide add
 5. User can goes to voting result page directly of each question.
 6. User can go back to list of polls(index page) from detail page.
 7. User can only vote only one in each question.
+8. Configuration data are externalized.
+9. Github automatically run unit test.
