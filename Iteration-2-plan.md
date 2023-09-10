@@ -1,5 +1,5 @@
 # Goal
-Add the end date, which represents ending date of each question, and provide additional functionality for both the publish date and end date. Additionally, create a unit test for these functions. 
+Add the end date, which represents ending date of each question, and provide additional functionality for both the publish date and end date. Crearte new features and redesign template of each page. Additionally, create a unit test for test the functions. 
 # Milestone
 1. Plan to done this iteration2 before due date.
 2. Application add end date for voting.
