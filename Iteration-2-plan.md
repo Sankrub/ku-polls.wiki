@@ -4,7 +4,8 @@ Add the end date, which represents ending date of each question, and provide add
 1. Plan to done this iteration2 before due date.
 2. Application add end date for voting.
 3. Administrators can set the ending date of voting.
-4. Complete iteration2
+4. Configuration data are externalized.
+5. Complete iteration2
 # Features
 1. Only administator can set the end date of each question (can be null so it will allow voting anytime).
 2. Catch any question that have wrong published date or end date of voting (The question won't release until the date).
