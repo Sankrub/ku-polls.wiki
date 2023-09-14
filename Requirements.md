@@ -5,7 +5,7 @@
 5. Poll have end date which can set the close time for each poll.
 6. The application can redirect the page when the poll is can not vote.
 7. Github automatically run the unit test.
-8. Confifuration data externalize.
+8. Configuration data externalize.
 9. Login and logout for the polls.
 10. Need authentication username before vote so we can record who have been voted.
 11. User can change their vote even though they already voted.
