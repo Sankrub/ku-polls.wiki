@@ -19,7 +19,7 @@
 |           | - Allow users to change their votes during the voting period, with the new vote replacing the old one. |
 |           | - Unauthenticated users cannot vote, and poll detail page has a link to login page.. |
 |           | - Each user has only one vote per poll question. |
-|           | - A user can change his previous vote while a poll is open.. |
+|           | - A user can change his previous vote while a poll is open. |
 |           | - Provide instructions for installing and running application. |
 |           | - Provide sample data for polls, and instructions how to import it. |
 
