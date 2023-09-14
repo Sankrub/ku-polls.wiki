@@ -3,12 +3,12 @@
 |-----------|----------|
 | 1         | - A homepage that have questions. |
 |           | - Each question is the link to the vote answer. |
-|           | - Visitor can click the the question link and then choose the answer. |
+|           | - Visitor can select the the question link and then choose the answer. |
 |           | - Visitor can vote after making sure of that answer. |
 |           | - Visitor can see the total result after voted. |
-|           | - Only admin can be create, delete or edit the question and the answer. |
-|           | - Polls have database for collect the information. |
-|2          | - Poll have end date so the poll can be close.|
+|           | - Only administrato can be create, delete or edit the question and the answer. |
+|2          | - Poll have end date. No voting is allowed after end date.|
+|           | - Question has methods for is_published and can_vote with unit tests. |
 |           | - Redirect to the index page if visitor go to base url page. |
 |           | - User can goes to voting result page directly of each question. |
 |           | - User can only vote only one in each question. |
@@ -17,7 +17,9 @@
 |3          | - Implement user authentication, including registration and login features.|
 |           | - User must authenticate (login) in order to vote. |
 |           | - Allow users to change their votes during the voting period, with the new vote replacing the old one. |
+|           | - Unauthenticated users cannot vote, and poll detail page has a link to login page.. |
 |           | - Each user has only one vote per poll question. |
+|           | - A user can change his previous vote while a poll is open.. |
 |           | - Provide instructions for installing and running application. |
 |           | - Provide sample data for polls, and instructions how to import it. |
 
