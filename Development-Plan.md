@@ -14,6 +14,10 @@
 |           | - User can only vote only one in each question. |
 |           | - Configuration data are externalized. |
 |           | - Github automatically run unit test. |
+|3          | - Implement user authentication, including registration and login features.|
+|           | - Allow users to change their votes during the voting period, with the new vote replacing the old one. |
+|           | - Ensure consistent placement of "Login" and "Logout" links on most or all web pages. |
+
 
 ## Tech and Tool
 * python
