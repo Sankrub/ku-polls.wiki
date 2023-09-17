@@ -1,6 +1,3 @@
-# Domain model
-
-
 
 ## Relationship
 * User has many Votes
